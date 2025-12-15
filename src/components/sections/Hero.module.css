@@ -1,0 +1,298 @@
+.hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    background-color: transparent;
+    /* Transparent to show global grid */
+}
+
+.backgroundText {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 18vw;
+    /* Increased from 15vw */
+    font-weight: 900;
+    color: var(--color-text);
+    line-height: 0.85;
+    z-index: 1;
+    pointer-events: none;
+    white-space: nowrap;
+    opacity: 1;
+    text-align: center;
+    border: none !important;
+    background: transparent !important;
+    box-shadow: none !important;
+}
+
+.collageContainer {
+    position: relative;
+    z-index: 2;
+    width: 100%;
+    height: 100vh;
+    perspective: 1000px;
+}
+
+/* Main Images */
+.jeepImg {
+    position: absolute;
+    top: 30%;
+    right: 15%;
+    width: 18vw;
+    /* Reduced size */
+    max-width: 350px;
+    transform: rotate(-25deg);
+    z-index: 2;
+    border: none;
+    box-shadow: none;
+}
+
+.llamaImg {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 75vh;
+    width: auto;
+    max-width: 90vw;
+    z-index: 5;
+    border: none;
+    box-shadow: none;
+}
+
+/* Sticker Wow removed */
+
+/* Shapes */
+.shape {
+    position: absolute;
+    z-index: 15;
+}
+
+.starburst {
+    top: 5%;
+    left: 5%;
+    width: 140px;
+    /* Bigger */
+    height: 140px;
+    background: var(--color-accent-green);
+    clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%);
+    animation: spin 20s linear infinite;
+}
+
+.triangleTopRight {
+    top: 10%;
+    right: 5%;
+    width: 0;
+    height: 0;
+    border-left: 60px solid transparent;
+    border-right: 60px solid transparent;
+    border-bottom: 110px solid var(--color-accent-pink);
+    transform: rotate(25deg);
+}
+
+.triangleTopRight::after {
+    content: '';
+    position: absolute;
+    top: 30px;
+    left: -20px;
+    width: 40px;
+    height: 40px;
+    background: var(--color-accent-yellow);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+.sunBottomRight {
+    bottom: 10%;
+    right: 10%;
+    width: 90px;
+    height: 90px;
+    background: var(--color-accent-yellow);
+    border-radius: 50%;
+    box-shadow: 4px 4px 0 0 black;
+}
+
+.sunBottomRight::after {
+    content: '';
+    position: absolute;
+    bottom: -20px;
+    left: -20px;
+    width: 120px;
+    height: 20px;
+    background: var(--color-accent-pink);
+    transform: rotate(-10deg);
+    clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%, 10% 80%, 20% 100%, 30% 80%, 40% 100%, 50% 80%, 60% 100%, 70% 80%, 80% 100%, 90% 80%);
+}
+
+.triangleBottomLeft {
+    bottom: 15%;
+    left: 10%;
+    width: 0;
+    height: 0;
+    border-left: 40px solid transparent;
+    border-right: 40px solid transparent;
+    border-bottom: 70px solid var(--color-accent-pink);
+    transform: rotate(-15deg);
+}
+
+.triangleBottomLeft::after {
+    content: '';
+    position: absolute;
+    top: 20px;
+    left: -30px;
+    width: 60px;
+    height: 60px;
+    background: var(--color-accent-green);
+    border-radius: 50%;
+    z-index: -1;
+}
+
+/* UI Elements */
+.ctaButton {
+    position: absolute;
+    bottom: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: var(--color-accent-yellow);
+    color: black;
+    padding: 1rem 3rem;
+    font-size: 2rem;
+    font-family: var(--font-heading);
+    border: 4px solid black;
+    box-shadow: 8px 8px 0 0 black;
+    cursor: pointer;
+    z-index: 20;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.ctaButton:hover {
+    transform: translateX(-50%) translate(-2px, -2px);
+    box-shadow: 8px 8px 0 0 black;
+}
+
+.ctaButton:active {
+    transform: translateX(-50%) translate(2px, 2px);
+    box-shadow: 0 0 0 0 black;
+}
+
+.weatherWidget {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: 3px solid black;
+    background: white;
+    padding: 10px;
+    font-family: var(--font-body);
+    font-size: 0.8rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    box-shadow: 4px 4px 0 0 black;
+    z-index: 20;
+}
+
+/* Filters */
+.jeepImg,
+.llamaImg {
+    filter:
+        drop-shadow(2px 2px 0 white) drop-shadow(-2px -2px 0 white) drop-shadow(2px -2px 0 white) drop-shadow(-2px 2px 0 white) drop-shadow(5px 5px 5px rgba(0, 0, 0, 0.5));
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@media (max-width: 768px) {
+
+    /* Exact Red-circle Text */
+    .backgroundText {
+        font-size: 19vw;
+        line-height: 1.1;
+        /* Increased spacing */
+        top: 40%;
+        width: 100%;
+        text-align: center;
+        white-space: normal;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Exact Green-circle Jeep */
+    .jeepImg {
+        top: 15%;
+        right: -10%;
+        /* Slightly off canvas as requested in previous iterations, but ensuring visibility */
+        /* User diagram: Top Right, overlapping corner */
+        width: 40vw;
+        /* Significant size */
+        max-width: 220px;
+        transform: rotate(-15deg);
+    }
+
+    /* Exact Blue-circle Llama */
+    .llamaImg {
+        left: 50%;
+        transform: translateX(-50%);
+        bottom: 12%;
+        /* Above button */
+        height: 50vh;
+        /* Controlled height */
+        width: auto;
+        max-width: 90vw;
+        z-index: 5;
+    }
+
+    /* Button overlapping Llama's legs - Compact */
+    .ctaButton {
+        bottom: 18%;
+        /* Significantly higher */
+        width: auto;
+        /* Not full width */
+        min-width: 160px;
+        /* Standard button width */
+        padding: 0.8rem 2rem;
+        font-size: 1.3rem;
+    }
+
+    /* Tame shapes */
+    .starburst {
+        top: 3%;
+        left: 3%;
+        width: 70px;
+        height: 70px;
+    }
+
+    .triangleTopRight {
+        top: 5%;
+        right: 2%;
+        transform: scale(0.6) rotate(25deg);
+        display: none;
+    }
+
+    /* Jeep covers it */
+    .sunBottomRight {
+        bottom: 15%;
+        right: 5%;
+        width: 60px;
+        height: 60px;
+    }
+
+    .triangleBottomLeft {
+        bottom: 15%;
+        left: 5%;
+        transform: scale(0.6) rotate(-15deg);
+    }
+}

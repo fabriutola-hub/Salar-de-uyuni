@@ -1,0 +1,91 @@
+.section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg);
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--spacing-lg);
+}
+
+.card {
+    background: white;
+    padding: var(--spacing-md);
+    border: var(--border-thick);
+    box-shadow: var(--shadow-hard);
+}
+
+.cardHeader {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    margin-bottom: var(--spacing-md);
+    padding-bottom: var(--spacing-md);
+    border-bottom: var(--border-thick);
+    background: var(--color-accent-pink);
+    margin: -2rem -2rem 2rem -2rem;
+    /* Bleed to edge */
+    padding: 2rem;
+}
+
+.card:last-child .cardHeader {
+    background: var(--color-accent-green);
+}
+
+.cardTitle {
+    font-size: 2rem;
+    color: black;
+    text-transform: uppercase;
+}
+
+.seasonTitle {
+    color: black;
+}
+
+.healthTitle {
+    color: black;
+}
+
+.list {
+    list-style: none;
+}
+
+.listItem {
+    /* Styles handled in JSX usually, but here generally targeting li */
+}
+
+/* Targeting deep selectors if used in standard CSS, but here relying on context */
+.list li {
+    margin-bottom: var(--spacing-sm);
+    padding-left: 20px;
+    position: relative;
+    font-size: 1rem;
+    color: black;
+    font-family: var(--font-body);
+    font-weight: bold;
+}
+
+.list li::before {
+    content: '>';
+    position: absolute;
+    left: 0;
+    color: black;
+    font-weight: 900;
+}
+
+@media (max-width: 768px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

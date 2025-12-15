@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import './variables.css';
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-bg);
+    scroll-behavior: smooth;
+    font-size: 16px;
+    line-height: 1.4;
+    /* Pixel Grid Background */
+    background-image:
+        linear-gradient(#000 1px, transparent 1px),
+        linear-gradient(90deg, #000 1px, transparent 1px);
+    background-size: 40px 40px;
+    background-position: center;
+    /* Make grid lines very subtle or distinct? Prompt says "visible black pixel-grid pattern" */
+    background-blend-mode: normal;
+    /* Using a mask to make lines thinner? No, keep it raw. 
+     Just setting opacity of lines via rgba or similar if needed, 
+     but "Stark white with visible black" suggests high contrast.
+     Let's use rgba(0,0,0,0.1) for readability or go bold?
+     Prompt: "visible black pixel-grid pattern overlay".
+     Let's try 5% opacity black lines to avoid making text unreadable, 
+     or maybe 10%.
+  */
+}
+
+body {
+    overflow-x: hidden;
+    width: 100%;
+}
+
+/* Hard Grid Reset */
+html {
+    background-image:
+        linear-gradient(#000 2px, transparent 2px),
+        linear-gradient(90deg, #000 2px, transparent 2px);
+    background-size: 40px 40px;
+    background-color: var(--color-bg);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    color: var(--color-text);
+    letter-spacing: 1px;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    border-bottom: 2px solid transparent;
+}
+
+a:hover {
+    background-color: var(--color-accent-yellow);
+    color: #000;
+}
+
+img {
+    border: var(--border-thick);
+    box-shadow: var(--shadow-hard);
+}
+
+/* Button & Link Global Styles if needed, mostly handled in components */
+
+/* Scroll Reveal Animation */
+.reveal-hidden {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s steps(5), transform 0.5s steps(5);
+    /* Stuttery reveal */
+}
+
+.reveal-visible {
+    opacity: 1;
+    transform: translateY(0);
+}

@@ -1,0 +1,94 @@
+.section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg);
+}
+
+.title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: var(--spacing-lg);
+    text-transform: uppercase;
+    background: black;
+    color: white;
+    display: inline-block;
+    padding: 10px 20px;
+    transform: rotate(-2deg);
+}
+
+.intro {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto var(--spacing-lg);
+    color: black;
+    font-family: var(--font-body);
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-bottom: 3px solid var(--color-accent-pink);
+    padding-bottom: 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-md);
+}
+
+.card {
+    background: white;
+    padding: var(--spacing-md);
+    border: var(--border-thick);
+    transition: transform var(--transition-fast);
+    box-shadow: var(--shadow-hard);
+    position: relative;
+}
+
+.card:hover {
+    transform: translate(-5px, -5px);
+    box-shadow: 10px 10px 0 0 black;
+    background: var(--color-accent-yellow);
+}
+
+.iconWrapper {
+    font-size: 2rem;
+    margin-bottom: var(--spacing-sm);
+    color: black;
+    border: 2px solid black;
+    width: 50px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: white;
+}
+
+.cardTitle {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-xs);
+    color: black;
+    text-transform: uppercase;
+    font-weight: 900;
+}
+
+.cardText {
+    font-size: 1rem;
+    color: black;
+    margin-bottom: var(--spacing-sm);
+    line-height: 1.4;
+    font-family: var(--font-body);
+}
+
+.tipBox {
+    background: black;
+    color: var(--color-accent-green);
+    padding: 10px;
+    font-size: 0.9rem;
+    border: 2px solid var(--color-accent-green);
+    font-weight: bold;
+}
+
+.tipLabel {
+    display: block;
+    color: white;
+    margin-bottom: 4px;
+    text-transform: uppercase;
+}

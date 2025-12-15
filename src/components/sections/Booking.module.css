@@ -1,0 +1,75 @@
+.section {
+    padding: var(--spacing-xl) 0;
+    background: white;
+    color: black;
+    text-align: center;
+    border-top: var(--border-thick);
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    border: var(--border-thick);
+    padding: var(--spacing-lg);
+    box-shadow: 15px 15px 0 0 black;
+    background: var(--color-accent-green);
+}
+
+.title {
+    font-size: 4rem;
+    margin-bottom: var(--spacing-md);
+    text-transform: uppercase;
+    color: black;
+    line-height: 0.9;
+}
+
+.text {
+    font-size: 1.5rem;
+    margin-bottom: var(--spacing-lg);
+    color: black;
+    font-weight: bold;
+    font-family: var(--font-body);
+}
+
+.btnGroup {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-md);
+    flex-wrap: wrap;
+}
+
+.primaryBtn {
+    background-color: var(--color-accent-yellow);
+    color: black;
+    padding: 1.5rem 3rem;
+    font-weight: 900;
+    font-size: 1.5rem;
+    border: var(--border-thick);
+    cursor: pointer;
+    transition: transform var(--transition-fast);
+    box-shadow: 5px 5px 0 0 black;
+    text-transform: uppercase;
+}
+
+.primaryBtn:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 8px 8px 0 0 black;
+}
+
+.secondaryBtn {
+    background-color: white;
+    color: black;
+    padding: 1.5rem 3rem;
+    font-weight: 900;
+    font-size: 1.5rem;
+    border: var(--border-thick);
+    cursor: pointer;
+    transition: background var(--transition-fast);
+    box-shadow: 5px 5px 0 0 black;
+    text-transform: uppercase;
+}
+
+.secondaryBtn:hover {
+    background-color: black;
+    color: white;
+}

@@ -1,0 +1,189 @@
+.section {
+    padding: var(--spacing-xl) 0;
+    background-color: var(--color-bg);
+    /* White */
+    position: relative;
+    /* Grid usually handles background */
+}
+
+.header {
+    text-align: center;
+    margin-bottom: var(--spacing-lg);
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    border: var(--border-thick);
+    background: var(--color-accent-green);
+    padding: var(--spacing-md);
+    box-shadow: var(--shadow-hard);
+    transform: rotate(-1deg);
+}
+
+.title {
+    font-size: 3rem;
+    margin-bottom: var(--spacing-xs);
+    color: black;
+}
+
+.subtitle {
+    color: black;
+    font-family: var(--font-body);
+    font-weight: bold;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    /* Reduced from 300px for smaller phones */
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-lg);
+    padding: var(--spacing-md);
+}
+
+.card {
+    background: var(--color-white);
+    border: var(--border-thick);
+    box-shadow: var(--shadow-hard);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: all 0.1s;
+    border-radius: 0;
+    /* No radius */
+}
+
+.card:hover {
+    transform: translate(-4px, -4px);
+    box-shadow: 10px 10px 0 0 black;
+}
+
+.cardImagePlaceholder {
+    height: 200px;
+    background-color: black;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-family: var(--font-heading);
+    text-transform: uppercase;
+    font-size: 2rem;
+    border-bottom: var(--border-thick);
+}
+
+/* Gradients? No. Flat bold colors now */
+.card:nth-child(1) .cardImagePlaceholder {
+    background: var(--color-accent-yellow);
+    color: black;
+}
+
+.card:nth-child(2) .cardImagePlaceholder {
+    background: var(--color-accent-green);
+    color: black;
+}
+
+.card:nth-child(3) .cardImagePlaceholder {
+    background: var(--color-accent-pink);
+    color: black;
+}
+
+.card:nth-child(4) .cardImagePlaceholder {
+    background: black;
+    color: white;
+}
+
+.cardBody {
+    padding: var(--spacing-md);
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.tags {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-bottom: var(--spacing-sm);
+}
+
+.tag {
+    font-size: 0.8rem;
+    padding: 4px 8px;
+    border: 2px solid black;
+    background-color: white;
+    color: black;
+    font-weight: 700;
+    text-transform: uppercase;
+    box-shadow: 2px 2px 0 0 black;
+}
+
+.cardTitle {
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.cardDuration {
+    font-size: 1rem;
+    background: black;
+    color: white;
+    display: inline-block;
+    padding: 2px 6px;
+    margin-bottom: var(--spacing-sm);
+}
+
+.cardDesc {
+    font-size: 1rem;
+    color: black;
+    margin-bottom: var(--spacing-md);
+    line-height: 1.4;
+    font-family: var(--font-body);
+}
+
+.highlights {
+    margin-bottom: var(--spacing-md);
+    border-top: 2px solid black;
+    padding-top: var(--spacing-sm);
+}
+
+.highlights h5 {
+    font-size: 1rem;
+    margin-bottom: 5px;
+    text-decoration: underline;
+}
+
+.highlights ul {
+    list-style: square inside;
+    font-size: 0.9rem;
+    color: black;
+}
+
+.cardFooter {
+    margin-top: auto;
+    padding-top: var(--spacing-sm);
+    border-top: var(--border-thick);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.price {
+    font-size: 1.5rem;
+    font-weight: 900;
+    color: black;
+}
+
+.detailsBtn {
+    background: black;
+    border: none;
+    color: white;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 10px 20px;
+    text-transform: uppercase;
+}
+
+.detailsBtn:hover {
+    background: var(--color-accent-pink);
+    color: black;
+}

@@ -1,0 +1,40 @@
+:root {
+  /* Neo-Brutalism Colors */
+  --color-bg: #FFFFFF;
+  --color-text: #000000;
+
+  --color-accent-yellow: #FFFF00;
+  /* Vibrant Yellow */
+  --color-accent-green: #CCFF00;
+  /* Acid Green */
+  --color-accent-pink: #FF0099;
+  /* Hot Pink */
+
+  /* Retaining some semantic names mapped to new style */
+  --color-primary-dark: #000000;
+  --color-primary-light: #333333;
+  --color-white: #FFFFFF;
+  --color-salt-gray: #FFFFFF;
+  /* Override gray background with white for high contrast */
+
+  /* Borders & Shadows */
+  --border-thick: 3px solid #000000;
+  --shadow-hard: 5px 5px 0px 0px #000000;
+  --shadow-hover: 8px 8px 0px 0px #000000;
+
+  /* Typography */
+  --font-heading: 'Impact', 'Anton', sans-serif;
+  /* Massive, heavy font */
+  --font-body: 'Courier New', Courier, monospace;
+  /* Digital/Raw vibe */
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Transitions - Snap instead of smooth */
+  --transition-fast: 0.1s ease;
+}
