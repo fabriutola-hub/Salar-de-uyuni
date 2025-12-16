@@ -42,13 +42,13 @@ const Footer = () => {
                     <div className={styles.column}>
                         <h4>Contact</h4>
                         <ul className={styles.linkList}>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                            <li className={styles.contactItem}>
                                 <Mail size={16} /> info@uyuni2025.bo
                             </li>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                            <li className={styles.contactItem}>
                                 <Phone size={16} /> +591 2 123 4567
                             </li>
-                            <li style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
+                            <li className={styles.contactItem}>
                                 <MapPin size={16} /> Av. Ferroviaria, Uyuni, Bolivia
                             </li>
                         </ul>
@@ -57,9 +57,9 @@ const Footer = () => {
 
                 <div className={styles.bottomBar}>
                     <p>&copy; 2025 Uyuni Expeditions. All rights reserved.</p>
-                    <div style={{ display: 'flex', gap: '20px' }}>
-                        <Instagram size={20} style={{ cursor: 'pointer' }} />
-                        <Facebook size={20} style={{ cursor: 'pointer' }} />
+                    <div className={styles.socialIcons}>
+                        <Instagram size={20} className={styles.socialIcon} />
+                        <Facebook size={20} className={styles.socialIcon} />
                     </div>
                 </div>
             </div>

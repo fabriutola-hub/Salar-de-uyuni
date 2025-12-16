@@ -90,3 +90,23 @@
     color: #ccc;
     font-size: 0.9rem;
 }
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.socialIcons {
+    display: flex;
+    gap: 20px;
+}
+
+.socialIcon {
+    cursor: pointer;
+    transition: color var(--transition-fast);
+}
+
+.socialIcon:hover {
+    color: var(--color-accent-yellow);
+}

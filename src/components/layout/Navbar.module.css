@@ -4,7 +4,6 @@
     left: 0;
     height: 100vh;
     width: 80px;
-    /* Slim sidebar */
     background: var(--color-bg);
     border-right: var(--border-thick);
     display: flex;
@@ -13,6 +12,11 @@
     justify-content: space-between;
     padding: var(--spacing-md) 0;
     z-index: 1000;
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.sidebar.hidden {
+    transform: translateX(-100%);
 }
 
 .logo {
@@ -26,6 +30,12 @@
     margin-bottom: var(--spacing-lg);
     cursor: pointer;
     letter-spacing: 2px;
+    transition: color 0.2s, transform 0.2s;
+}
+
+.logo:hover {
+    color: var(--color-accent-pink);
+    transform: rotate(180deg) scale(1.1);
 }
 
 .navLinks {
@@ -35,6 +45,7 @@
     align-items: center;
     flex-grow: 1;
     justify-content: center;
+    list-style: none;
 }
 
 .navLink {
@@ -48,12 +59,30 @@
     text-transform: uppercase;
     padding: 10px 5px;
     border-right: 3px solid transparent;
-    transition: all var(--transition-fast);
+    transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+    position: relative;
+}
+
+.navLink::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 50%;
+    transform: translateY(-50%) scaleY(0);
+    width: 3px;
+    height: 100%;
+    background: var(--color-accent-yellow);
+    transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .navLink:hover {
     background-color: var(--color-accent-yellow);
     box-shadow: 5px 0 0 0 #000;
+    transform: rotate(180deg) translateX(-3px);
+}
+
+.navLink:hover::after {
+    transform: translateY(-50%) scaleY(1);
 }
 
 .mobileMenuBtn {
@@ -110,4 +139,15 @@
         margin-left: 0;
         margin-top: 60px;
     }
+}
+
+.navLinkAccent {
+    color: var(--color-accent-pink) !important;
+}
+
+.yearLabel {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    font-weight: bold;
+    font-family: var(--font-body);
 }
